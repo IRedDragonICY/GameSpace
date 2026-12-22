@@ -1,4 +1,6 @@
-# GameSpace
+# [EOL] GameSpace 
+
+**MOVED TO PENTAS _https://github.com/Yasvara/android_packages_apps_Pentas_**
 
 IRedDragonICY's GameSpace is a heavily modified fork of [chaldeaprjkt's GameSpace](https://github.com/chaldeaprjkt/packages_apps_GameSpace). It serves as an advanced alternative to Google's proprietary implementation of the Game Dashboard with the goal of providing a powerful user-interface for the [Android Game Mode API](https://developer.android.com/games/gamemode/gamemode-api) and hardware-level GPU tuning.
 
